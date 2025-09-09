@@ -1,4 +1,4 @@
-Django==2.2.15
+Django==4.2.24
 gunicorn
 eventlet
 psycopg2-binary
